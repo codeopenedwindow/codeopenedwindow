@@ -1,4 +1,4 @@
-##👋 Welcome, I'm Damian Palusinski
+## 👋 Welcome, I'm Damian Palusinski
 
 - 🔭 I'm a university student passionate about **computers**, **cybersecurity**, and **digital forensics**.
 - 🌱 I’m currently learning **Pyhton**, exploring new tools, and expanding my technical skills.
