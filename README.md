@@ -7,4 +7,4 @@
 ---
 
 ### 📫 Contact
-LinkedIn: https://www.linkedin.com/in/damianpalusinski/
+[LinkedIn](https://www.linkedin.com/in/damianpalusinski/)
